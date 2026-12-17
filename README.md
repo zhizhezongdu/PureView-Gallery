@@ -8,11 +8,11 @@
 - **照片与大图混合优化**：JPG 照片支持 EXIF 缩略图快速读取；大体积 PNG 与漫画原图采用流式解码防内存溢出，全屏查看时优先保障当前画面加载带宽。
 - **纯净轻量**：仅申请必要的本地相册读取与网络权限，不收集、不上传任何用户数据。
 
-[./banner.jpeg]
+<img src="banner.jpeg" width="100%">
 
-[./tablet.jpeg]
+<img src="tablet.jpeg" width="100%">
 
-[./smb.jpeg]
+<img src="smb.jpeg" width="100%">
 
 ### v1.0.17 优化与修复
 - 修复全屏点击大图时缩略图缓存键不匹配导致的短暂黑屏闪烁。
